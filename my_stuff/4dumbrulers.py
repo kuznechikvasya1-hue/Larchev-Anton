@@ -73,7 +73,7 @@ def movement(id, attack):
     num = id['number']
     direc = random.randint(1,4)
     if direc == 1 and cy-1 >= 0:
-        if map_data[cx][cy-1] == 0 or map_data[cx][cy-1] == num or (attack == True and id['army']-2 >= 0 and map_data[cx][cy-1] != 0 and map_data[cx][cy-1] != num): # если кто-то посмотрит этот код - не спрашивайте.
+        if map_data[cx][cy-1] == 0 or map_data[cx][cy-1] == num or (attack == True and id['army']-2 >= 0 and map_data[cx][cy-1] != 0 and map_data[cx][cy-1] != num):
             id['cy'] -= 1
             cy -= 1
             map_data[cx][cy] = num

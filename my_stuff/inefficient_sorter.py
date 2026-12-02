@@ -66,7 +66,6 @@ def better_sort():
                         root.update()
                         time.sleep(0.01)
                     except IndexError:
-                        create_polls(list_to_sort)
-                        root.update()
+                        pass
 
 root.mainloop()

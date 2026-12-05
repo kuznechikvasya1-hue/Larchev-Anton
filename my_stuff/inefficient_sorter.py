@@ -5,6 +5,7 @@ import time
 root = tk.Tk()
 root.title("Самый бесполезный сортировщик")
 
+sorting_type = 1
 
 list_to_sort = []
 for x in range(60):
@@ -16,7 +17,7 @@ root.resizable(False,False)
 root.geometry(f"{80+15*len(list_to_sort)+(15*(len(list_to_sort)-1))}x{20*(max(list_to_sort)+1)+100}")
 canvas = tk.Canvas(root, width=40+15*len(list_to_sort)+(15*(len(list_to_sort)-1)), height=20*(max(list_to_sort)+1)+20, bg="black")
 canvas.pack()
-button = tk.Button(root, width=18, height=3,text="Начать сортировку", command=lambda: better_sort())
+button = tk.Button(root, width=18, height=3,text="Начать сортировку", command=lambda: choosing_sorting_type(sorting_type))
 button.pack(pady=20)
 
 def create_polls(list_of_nums):
@@ -38,7 +39,13 @@ def sorted_check(list_of_nums):
             pass
     return(nums_in_correct)
 
-def start_sorting():
+def choosing_sorting_type(type):
+    if type = 1:
+        bogo_sort(list_to_sort)
+    elif type = 2:
+        better_sort(list_to_sort)
+
+def bogo_sort():
     rnd.shuffle(list_to_sort)
     while True:
         if sorted_check(list_to_sort) == (len(list_to_sort)-1):

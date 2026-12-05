@@ -1,11 +1,10 @@
 import random as rnd
 import tkinter as tk
-import time
 
 root = tk.Tk()
 root.title("Самый бесполезный сортировщик")
 
-sorting_type = 1
+sorting_type = 2
 
 list_to_sort = []
 for x in range(60):
@@ -40,10 +39,10 @@ def sorted_check(list_of_nums):
     return(nums_in_correct)
 
 def choosing_sorting_type(type):
-    if type = 1:
-        bogo_sort(list_to_sort)
-    elif type = 2:
-        better_sort(list_to_sort)
+    if type == 1:
+        bogo_sort()
+    elif type == 2:
+        better_sort()
 
 def bogo_sort():
     rnd.shuffle(list_to_sort)
@@ -71,7 +70,6 @@ def better_sort():
                             list_to_sort[x], list_to_sort[x+1] = list_to_sort[x+1], list_to_sort[x]
                         create_polls(list_to_sort)
                         root.update()
-                        time.sleep(0.01)
                     except IndexError:
                         pass
 

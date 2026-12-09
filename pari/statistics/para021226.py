@@ -23,4 +23,4 @@ def sleep_stats(sleeping):
         print("Вы спите... ПЛОХО 😨😨😨")
     print(f"дисперсия сна: {stat.variance(sleeping)}")
 
-sleep_stats(sleeping_time)
+#sleep_stats(sleeping_time)

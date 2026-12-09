@@ -166,7 +166,6 @@ def zalooper():
     txtcanvas.create_text(10, 90, text=' '.join(['blur army:', str(blur['army']), 'aggression:', str(int(blur['agression']*100))]), fill=COLORS[blur['number']], font=("Arial", 14), anchor="sw")
     txtcanvas.create_text(SIZE*CELL+200-10, 90, text=' '.join(['yelr army:', str(yelr['army']), 'aggression:', str(int(yelr['agression']*100))]), fill=COLORS[yelr['number']], font=("Arial", 14), anchor="se")
     txtcanvas.create_text(SIZE*CELL+200-10, 10, text=' '.join(['grer army:', str(grer['army']), 'aggression:', str(int(grer['agression']*100))]), fill=COLORS[grer['number']], font=("Arial", 14), anchor="ne")
-
     draw_map(map_data)
     if sum(row.count(0) for row in map_data) == 0:
         for ruler in rulers:
